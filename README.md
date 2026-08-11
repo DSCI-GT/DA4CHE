@@ -51,6 +51,13 @@ notes and assets rather than adding new ones. See `CITATION.cff`.
 
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — share and adapt for any purpose,
-including commercially, with credit. Full terms in `LICENSE.txt`, which also gives a suggested
-attribution line.
+Copyright © 2026 A. J. Medford, Georgia Institute of Technology.
+
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — share and adapt for
+any purpose, including commercially, provided you give credit, link to the license, and
+indicate whether changes were made. Full terms in `LICENSE.txt`.
+
+Suggested attribution:
+
+> A. J. Medford, *Data Analytics for Chemical Engineers*, edition `vYYYY.MM`, Georgia Institute
+> of Technology. <https://dsci-gt.github.io/DA4CHE/> Licensed under CC BY 4.0.
