@@ -1,0 +1,56 @@
+# Citation metadata for the released editions of DA4CHE.
+#
+# `version` and `date-released` are maintained by scripts/release.py in the
+# DA4CHE-manager control plane -- do not edit them by hand. A new edition sets
+# both; a patch bumps `date-released` only, since patches are absorbed into the
+# current edition rather than creating a new one.
+cff-version: 1.2.0
+message: "If you use this book, please cite the edition you read."
+
+# CFF 1.2.0 permits only `software` or `dataset` at the top level. The book is
+# neither, so the human-facing citation is given under `preferred-citation`
+# below, where `type: book` is available.
+type: software
+
+title: "Data Analytics for Chemical Engineers"
+abstract: >-
+  An open course book on data science methods for chemical engineers, covering
+  numerical methods, regression, classification, data management, exploratory
+  data analysis, and advanced topics including time series and neural networks.
+  Methods are developed throughout against chemical engineering data rather than
+  generic benchmark datasets. Written for ChBE 4745/6745 at the Georgia Institute
+  of Technology, part of the Graduate Certificate in Data Science for the
+  Chemical Industry.
+
+authors:
+  - family-names: Medford
+    given-names: "A. J."
+    email: ajm@gatech.edu
+    affiliation: "School of Chemical and Biomolecular Engineering, Georgia Institute of Technology"
+
+license: CC-BY-4.0
+version: "v2026.08"
+date-released: "2026-08-11"
+url: "https://dsci-gt.github.io/DA4CHE/"
+repository-code: "https://github.com/DSCI-GT/DA4CHE"
+
+keywords:
+  - chemical engineering
+  - data science
+  - machine learning
+  - open educational resources
+  - Jupyter Book
+
+preferred-citation:
+  type: book
+  title: "Data Analytics for Chemical Engineers"
+  authors:
+    - family-names: Medford
+      given-names: "A. J."
+      affiliation: "School of Chemical and Biomolecular Engineering, Georgia Institute of Technology"
+  version: "v2026.08"
+  year: 2026
+  month: 8
+  publisher:
+    name: "Georgia Institute of Technology"
+  url: "https://dsci-gt.github.io/DA4CHE/v2026.08/"
