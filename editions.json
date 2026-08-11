@@ -6,7 +6,9 @@
       "published": "2026-08-11",
       "patch": 0,
       "updated": "2026-08-11",
-      "source_commit": "ad8cdbdf668d45a9eaaeb520d1c2ebe4dd08de47"
+      "source_commit": "ad8cdbdf668d45a9eaaeb520d1c2ebe4dd08de47",
+      "doi": "10.5281/zenodo.21892699"
     }
-  ]
+  ],
+  "concept_doi": "10.5281/zenodo.21892698"
 }

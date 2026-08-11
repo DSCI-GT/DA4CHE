@@ -29,6 +29,9 @@ authors:
     affiliation: "School of Chemical and Biomolecular Engineering, Georgia Institute of Technology"
 
 license: CC-BY-4.0
+# Concept DOI: resolves to the newest edition, and is the right thing to
+# cite when referring to the book rather than one specific edition.
+doi: "10.5281/zenodo.21892698"
 version: "v2026.08"
 date-released: "2026-08-11"
 url: "https://dsci-gt.github.io/DA4CHE/"

@@ -1,5 +1,7 @@
 # DA4CHE — released editions
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21892698.svg)](https://doi.org/10.5281/zenodo.21892698)
+
 Published editions of **Data Analytics for Chemical Engineers**, the course book for
 ChBE 4745/6745 at the Georgia Institute of Technology. Part of the [Graduate Certificate in
 Data Science for the Chemical Industry](https://www.chbe.gatech.edu/graduate-certificate-data-science-chemical-industry).
@@ -23,9 +25,9 @@ development repository.
 
 Each edition is identified by year and month and lives at a URL that does not change.
 
-| Edition | Semester | Published | Patch | Read |
-|---|---|---|---|---|
-| [`v2026.08`](https://github.com/DSCI-GT/DA4CHE/releases/tag/v2026.08) | Fall 2026 edition | 2026-08-11 | — | [read](https://dsci-gt.github.io/DA4CHE/v2026.08/) |
+| Edition | Semester | Published | Patch | DOI | Read |
+|---|---|---|---|---|---|
+| [`v2026.08`](https://github.com/DSCI-GT/DA4CHE/releases/tag/v2026.08) | Fall 2026 edition | 2026-08-11 | — | [10.5281/zenodo.21892699](https://doi.org/10.5281/zenodo.21892699) | [read](https://dsci-gt.github.io/DA4CHE/v2026.08/) |
 
 Older editions are pruned from the website once four newer ones exist; their full HTML and PDF
 remain attached to the corresponding release below.
