@@ -25,7 +25,7 @@ Each edition is identified by year and month and lives at a URL that does not ch
 
 | Edition | Semester | Published | Patch | Read |
 |---|---|---|---|---|
-| _none yet_ | | | | |
+| [`v2026.08`](https://github.com/DSCI-GT/DA4CHE/releases/tag/v2026.08) | Fall 2026 edition | 2026-08-11 | — | [read](https://dsci-gt.github.io/DA4CHE/v2026.08/) |
 
 Older editions are pruned from the website once four newer ones exist; their full HTML and PDF
 remain attached to the corresponding release below.
